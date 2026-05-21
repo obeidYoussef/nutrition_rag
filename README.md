@@ -12,8 +12,6 @@ It uses a **three-agent architecture**:
 - **General chat agent**: handles greetings and off-topic messages politely (short + redirects to nutrition).
 - **RAG supervisor**: retrieves relevant chunks from a local vector database (Chroma) and generates a response using only those retrieved excerpts.
 
-> ⚠️ Medical disclaimer: this project is for informational purposes and does not provide medical advice. Always consult qualified professionals for clinical decisions.
-
 ---
 
 ## Main purpose
