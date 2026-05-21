@@ -1,7 +1,7 @@
 > ⚠️ Important Note (Data / GitHub)
 
-The original textbooks and extracted dataset are not included in the GitHub repository due to copyright restrictions.
-Only the processing pipeline, code, and example structures are provided.
+> The original textbooks and extracted dataset are not included in the GitHub repository due to copyright restrictions.
+> Only the processing pipeline, code, and example structures are provided.
 
 # NutriRAG (Nutrition Textbook RAG Assistant)
 
