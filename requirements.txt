@@ -1,0 +1,11 @@
+pymupdf
+pdfplumber
+pillow
+imagehash
+python-dotenv
+google-genai
+sentence-transformers
+chromadb
+groq
+streamlit
+langsmith
