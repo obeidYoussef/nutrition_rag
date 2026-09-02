@@ -20,7 +20,7 @@ import settings  # loads .env from project root
 
 CHROMA_DIR      = os.getenv("CHROMA_DIR", settings.CHROMA_DIR)
 COLLECTION_NAME = os.getenv("COLLECTION_NAME", "nutrition_rag")
-EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "all-MiniLM-L6-v2")
+EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "BAAI/bge-m3")
 TOP_K           = int(os.getenv("RETRIEVAL_TOP_K", "10"))
 
 
